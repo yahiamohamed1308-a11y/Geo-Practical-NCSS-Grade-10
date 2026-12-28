@@ -1,1 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rocks and minerals mock exam</title>
+<meta name="description" content="A mock exam on 21 rock and mineral samples, prepared by Yahia Mohamed, New Cairo STEM School. Name each sample from its photo and see at once if you are right.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230F4C6B'/%3E%3Cpath d='M14 56V28L32 8l18 20v28z' fill='%23EAF5F3'/%3E%3Cpath d='M32 8v48h18V28z' fill='%239CCBD3'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light;--bg:#F6F2E9;--ink:#22201D;--soft:#574F45;--fill:#E9E0CE;--line:#CDBFA6;--fam:#22201D;--card:#FFFDF8;--ok:#0b6b4f;--bad:#a52b1c;--sun:#FFD98A;
+--logo:url(img/logo.png);--cover:url(img/cover.jpg);--ign:url(img/ign.jpg);--sed:url(img/sed.jpg);--strip:url(img/strip.jpg)}
+.fm{--fam:#0F4C6B;--bg:#E6F0F1;--fill:#CFE2E5;--line:#A9C6CC}.fi{--fam:#A5371A;--bg:#FBECE0;--fill:#F4D5BF;--line:#E0B498}.fs{--fam:#7A5410;--bg:#F8EFD6;--fill:#EEDDB0;--line:#D6BE82}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Nunito Sans",Arial,sans-serif;overflow-x:clip;min-height:100vh;display:flex;flex-direction:column}section{flex:1;width:100%}footer{width:100%;max-width:1100px;margin:auto;padding:0 16px 22px;color:var(--soft)}footer summary{cursor:pointer;font-weight:700;width:max-content}footer p{margin-top:6px;max-width:46em}.strata{height:52px;background:var(--strip) center/auto 100% repeat-x;flex:none}
+.logo{background:var(--logo) center/cover;border-radius:50%;flex:none}.band{background:var(--fam);color:#FBF3E4}.band>div{max-width:1100px;margin:auto;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:16px}.band .logo{width:72px;height:72px}.band small{display:block;font-size:16px;font-weight:700;color:var(--sun)}
+h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;line-height:1.1;margin:0;font-weight:700}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:28px}h3{font-size:20px}p{margin:0}
+main{max-width:1100px;margin:auto;padding:24px 16px 56px}
+button,select,input{font:inherit;color:inherit;min-height:46px;border-radius:6px;border:1.5px solid var(--line);background:var(--card);padding:8px 14px}
+button{cursor:pointer;font-weight:700}button.go{background:var(--fam);border-color:var(--fam);color:#fff}
+:focus-visible{outline:3px solid #C77700;outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.soft{color:var(--soft)}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>@font-face{font-family:"Zilla Slab";font-weight:700;src:url(fonts/zilla-slab-700.woff2) format("woff2")}@font-face{font-family:"Nunito Sans";font-weight:400;src:url(fonts/nunito-sans-400.woff2) format("woff2")}@font-face{font-family:"Nunito Sans";font-weight:700;src:url(fonts/nunito-sans-700.woff2) format("woff2")}</style></head><body>
+<style>
+.hero{background:#0F3A52 var(--cover) center 62%/cover;color:#FFF8EA}.hero>div{max-width:1100px;margin:auto;padding:36px 16px 40px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px 32px;align-items:start}
+.hero p{margin-top:12px;font-size:19px;max-width:34em}.hero .logo{width:168px;height:168px}.mos{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.mos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;border:4px solid #fff;display:block}
+.by{justify-self:start;grid-column:1/-1;background:#22201D;border-radius:8px;padding:14px 22px}.by p{margin:0;font-size:17px}.by p:first-child{color:var(--sun)}.by strong{font:700 30px/1.2 "Zilla Slab",Georgia,serif}
+.set{display:grid;gap:22px}.set label.o{display:flex;gap:12px;padding:14px 16px;border:2px solid var(--line);border-radius:8px;cursor:pointer;background:var(--bg);overflow:hidden}.set label.o:has(:checked){border-color:var(--fam);background:var(--fill)}.set label.o b{color:var(--fam);font:700 21px/1.25 "Zilla Slab",Georgia,serif}
+.set label.o::before{content:"";order:2;margin:-14px -16px -14px auto;width:128px;flex:none;background:var(--p) var(--o,center)/var(--z,cover) no-repeat}
+.set input[type=radio]{flex:none;min-height:0;width:20px;height:20px;margin:3px 0 0;accent-color:var(--fam)}.set b{display:block}.secs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.secs label:last-child{grid-column:1/-1}
+@media(max-width:680px){.secs{grid-template-columns:minmax(0,1fr)}.hero .logo{width:84px;height:84px}.hero>div{padding-top:22px;gap:18px 12px}.mos{grid-template-columns:repeat(3,minmax(0,1fr))}.set label.o::before{width:84px}}
+</style>
+<section id="start">
+<div class="hero"><div><div><h1>Would you pass the exam today?</h1><p>Look at the photo, type the name, and answer its properties. You see if you are right after every sample, and your score at the end.</p></div><div class="logo" role="img" aria-label="New Cairo STEM School logo"></div><div class="mos" id="mos"></div><div class="by"><p>Prepared by</p><strong>Yahia Mohamed</strong><p>New Cairo STEM School</p></div></div></div>
+<main><div class="set">
+<h2>Choose a section</h2>
+<div class="secs"><label class="o fm" style="--p:url(&quot;data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 110'><rect width='128' height='110' fill='%230F4C6B'/><g stroke='%2322201D' stroke-width='2.5' stroke-linejoin='round'><path d='M22 98V58l12-16 12 16v40z' fill='%239CCBD3'/><path d='M34 42v56h12V58z' fill='%236FAAB8'/><path d='M82 98V50l12-18 14 18v48z' fill='%23E9B7A6'/><path d='M94 32v66h14V50z' fill='%23CF8E7B'/><path d='M44 98V34l19-24 21 24v64z' fill='%23EAF5F3'/><path d='M63 10v88h21V34z' fill='%23B9DBDD'/><path d='M44 34h40' fill='none'/><path d='M10 98h108' /></g></svg>&quot;)"><input type="radio" name="n" id="n-m" value="m" checked><span><b>Minerals</b><span class="soft">9 samples, such as quartz, mica and talc</span></span></label>
+<label class="o fi" style="--p:var(--ign);--z:auto 150%;--o:79% 20%"><input type="radio" name="n" id="n-i" value="i"><span><b>Igneous rocks</b><span class="soft">6 samples, such as granite and basalt</span></span></label>
+<label class="o fs" style="--p:var(--sed);--z:auto 170%;--o:8% 45%"><input type="radio" name="n" id="n-s" value="s"><span><b>Sedimentary rocks</b><span class="soft">6 samples, such as shale and sandstone</span></span></label>
+<label class="o" style="--p:var(--cover);--z:auto 210%;--o:85% 88%"><input type="radio" name="n" id="n-10" value="10"><span><b>10 random</b><span class="soft">A mix: 4 minerals, 3 igneous, 3 sedimentary</span></span></label>
+<label class="o" style="--p:var(--cover);--z:auto 210%;--o:95% 88%"><input type="radio" name="n" id="n-all" value="all"><span><b>All 21 samples</b><span class="soft">The full exam, and the best way to see if you are ready</span></span></label>
+</div>
+<p class="soft">There is no metamorphic section because none of the 21 samples is a metamorphic rock.</p>
+<label class="row" for="pass">Pass mark, in percent <input id="pass" type="number" min="1" max="100" value="50" style="width:96px"></label>
+<p class="soft">Change the pass mark if your exam uses a different one. Close your notes before you start. Nothing is saved, so closing or refreshing the page starts a new test.</p>
+<div><button class="go" id="begin">Start the test</button></div>
+</div></main></section>
 
+<style>
+.bar{height:8px;background:var(--fill)}.bar i{display:block;height:100%;background:#E0912B}
+.q{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin-top:20px}.q>img{width:100%;max-height:600px;object-fit:contain;background:#fff;border:6px solid #fff;border-radius:8px}
+.f{display:grid;gap:14px;align-content:start}.f label{display:grid;gap:5px;font-weight:700}.f select,.f input{width:100%;font-weight:400}
+.fb{padding:16px 18px;border-radius:8px;color:#fff;background:#0b6b4f}.fb.part{background:#7a5200}.fb.wrong{background:#a52b1c}.fb ul{margin:8px 0 0;padding-left:20px}.f :disabled{opacity:1;cursor:default}.f .ok,.f .bad{font-size:15px}.f .r1{border-color:var(--ok)}.f .r0{border-color:var(--bad)}
+.nav{margin-top:24px;justify-content:space-between}.ask{background:var(--fill);padding:16px;border-radius:8px;margin-top:20px}
+@media(max-width:680px){.q{grid-template-columns:minmax(0,1fr);gap:18px}.q>img{max-height:320px}}
+</style>
+<section id="test" hidden><div class="band"><div><div><small>Rocks and minerals mock exam</small><h2 id="qn"></h2></div><div class="logo" role="img" aria-label="New Cairo STEM School logo"></div></div></div><div class="bar"><i id="pb"></i></div><main><div class="q"><img id="ph" alt="Sample to identify"><div class="f" id="form"></div></div>
+<div class="row nav"><button id="prev">Previous</button><button class="go" id="next">Check my answer</button></div>
+<div class="ask" id="ask" hidden><p id="askt"></p><div class="row" style="margin-top:12px"><button id="back">Keep answering</button><button class="go" id="fin">Check anyway</button></div></div>
+</main></section>
+
+<style>
+.ver{color:#fff;background:#0b6b4f}.ver>div{max-width:1100px;margin:auto;padding:36px 16px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px 36px;align-items:center}
+.ver strong{font:700 clamp(64px,13vw,120px)/1 "Zilla Slab",Georgia,serif}.ver p{margin-top:10px;font-size:19px}.no{background:#a52b1c}.mid{background:#7a5200}
+.sp{display:grid;gap:12px;margin:18px 0 36px}.sp div{display:grid;grid-template-columns:170px minmax(0,1fr) 56px;gap:12px;align-items:center}.sp span{background:var(--fill);height:20px;border-radius:4px;overflow:hidden}.sp i{display:block;height:100%;background:var(--fam)}
+.r{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1.5px solid var(--line)}.r img{width:120px;height:120px;object-fit:cover;border-radius:6px}.r ul{margin:8px 0 0;padding-left:20px}.ok{color:var(--ok);font-weight:700}.bad{color:var(--bad);font-weight:700}
+@media(max-width:600px){.ver .logo{display:none}.ver>div{grid-template-columns:minmax(0,1fr)}.sp div{grid-template-columns:110px minmax(0,1fr) 48px}.r{grid-template-columns:76px minmax(0,1fr)}.r img{width:76px;height:76px}}
+</style>
+<section id="res" hidden><div class="ver" id="ver"><div><strong id="pct"></strong><div><h1 id="vt" style="font-size:clamp(28px,5vw,42px)"></h1><p id="vp"></p></div><div class="logo" style="width:120px;height:120px" role="img" aria-label="New Cairo STEM School logo"></div></div></div><main>
+<h2>Where the marks came from</h2><div class="sp" id="sp"></div>
+<h2 id="rh"></h2><p class="soft" style="margin:10px 0 18px">Half of each sample’s mark is the name, and half is the properties.</p>
+<div id="list"></div>
+<div class="row" style="margin-top:24px"><button class="go" id="again">Test only the weak ones</button><button id="new">Choose another section</button></div>
+</main></section>
+
+<footer><details><summary>Privacy and terms</summary><p>This page has no accounts, ads or tracking. Your answers stay on your screen and are not saved or sent anywhere. The company that hosts the page may keep its own visit logs.</p><p>This is a free practice test. The answers follow the class sample cards, so if your teacher says something different, follow your teacher.</p></details></footer>
+<div class="strata"></div>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const IMG={"quartz":["037","074"],"orthoclase":["010","047","084"],"hematite":["020"],"calcite":["057","094","030"],"halite":["067","003","040"],"galena":["077","013"],"mica":["050","087"],"gypsum":["023","060","097"],"talc":["033","070","006"],"granite":["043","080"],"diorite":["016","053"],"gabbro":["090","026"],"basalt":["063","100"],"scoria":["036","073"],"obsidian":["009","046","083"],"conglomerate":["019","056"],"breccia":["093","029"],"sandstone":["066","002","039"],"shale":["076","012"],"claystone":["049","086"],"limestone":["022","059","096"]};
+const G={m:'Mineral',i:'Igneous rock',s:'Sedimentary rock'};
+// question fields for each group; answers below are positions in these lists
+const NM={m:'Minerals',i:'Igneous rocks',s:'Sedimentary rocks'};
+const F={
+m:[['Color',['White','Pink','Gray','Dark gray','Colorless, yellow, gray','Vary (depends on the sample)']],
+['Streak',['White','Gray','Red','Black']],
+['Cleavage',['One perfect','Two at 90°','Cubic','Rhombic','No cleavage, conchoidal fracture','No cleavage, rough fracture']],
+['Hardness',['Scratched by fingernail, H 1','Scratched by fingernail, H 2','Scratched by fingernail (no number on the card)','Not scratched by fingernail, H 3','Scratched by an iron nail','Scratched by a steel file, H 6','Not scratched by glass, H 7']],
+['Luster',['Metallic','Nonmetallic, glassy','Nonmetallic, pearly','Nonmetallic, glassy to pearly','Nonmetallic, dull','Nonmetallic, greasy (“grassy” on the card)']],
+['Extra note on the card',['Nothing extra','Silicate mineral','Gives fizz with HCl acid','Salty','Soapy feeling','Specific gravity 7.5, heavy']]],
+i:[['Type',['Intrusive or plutonic','Extrusive or volcanic']],['Texture',['Coarse','Fine','Glassy','Frothy or vascular']],['Rate of cooling',['Slow','Fast','Very fast']],['Color',['Light','Dark, mafic']],
+['Minerals',['K feldspar, mica, quartz','Plagioclase, mica, quartz, amphibole, pyroxene','Plagioclase, amphibole, pyroxene','Not listed on the card']]],
+s:[['Type',['Clastic','Chemical']],['Made of',['Rounded gravel-size particles','Angular gravel-size particles','Sand-size particles','Clay and silt size particles','Clay-size particles','Calcite mineral']],['Extra note on the card',['Nothing extra','Has flat chips','Gives fizz with HCl acid']]]};
+const D={quartz:['Quartz','m',[5,0,4,6,1,0],5],orthoclase:['Orthoclase feldspar','m',[1,0,1,5,2,0],7],hematite:['Hematite','m',[3,2,5,4,4,0],9],calcite:['Calcite','m',[0,0,3,3,1,2],11],halite:['Halite','m',[0,0,2,2,1,3],13],galena:['Galena','m',[2,1,2,2,0,5],15],mica:['Mica','m',[4,0,0,1,3,1],17],gypsum:['Gypsum','m',[5,0,0,1,3,0],19],talc:['Talc','m',[5,0,0,0,5,4],21],
+granite:['Granite','i',[0,0,0,0,0],25],diorite:['Diorite','i',[0,0,0,0,1],27],gabbro:['Gabbro','i',[0,0,0,1,2],29],basalt:['Basalt','i',[1,1,1,1,2],31],scoria:['Scoria','i',[1,3,2,1,2],33],obsidian:['Obsidian','i',[1,2,2,0,3],35],
+conglomerate:['Conglomerate','s',[0,0,0],39],breccia:['Breccia','s',[0,1,0],41],sandstone:['Sandstone','s',[0,2,0],43],shale:['Shale','s',[0,3,1],45],claystone:['Claystone','s',[0,4,0],47],limestone:['Limestone','s',[1,5,2],49]};
+const ALT={galina:'galena',briccia:'breccia',feldspar:'orthoclase',orthoclasefeldspar:'orthoclase',kfeldspar:'orthoclase',clay:'claystone',sand:'sandstone',lime:'limestone'};
+const lev=(a,b)=>{let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]!==b[j-1]));p=c}return p[b.length]};
+// small spelling mistakes are accepted, but only when no other sample is as close
+const read=t=>{const w=t.toLowerCase().replace(/[^a-z]/g,'');if(!w)return[null,0];if(D[w])return[w,0];if(ALT[w])return[ALT[w],/^(galina|briccia)$/.test(w)?1:0];
+ const r=[...Object.keys(D),'orthoclasefeldspar'].map(k=>[k==='orthoclasefeldspar'?'orthoclase':k,lev(w,k),k.length]).sort((a,b)=>a[1]-b[1]);
+ return r[0][1]<=(r[0][2]>6?2:1)&&r[0][1]<r[1][1]?[r[0][0],1]:[null,0]};
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let S=null;
+const save=()=>{}; // nothing is saved
+const show=id=>{for(const x of['start','test','res'])$(x).hidden=x!==id;document.body.className=id!=='start'&&S?.sec?'f'+S.sec:'';scrollTo(0,0)}; // mixed tests stay neutral: a family colour would give the answer away
+const pic=q=>`img/s${q.p}.jpg`;
+let last=[],lastP={};
+// a new order every time: reshuffle if it starts like the last test, and change the photo where there is another one
+const make=(ks,pass,sec)=>{let o=mix(ks);for(let i=0;i<20&&ks.length>1&&o[0]===last[0];i++)o=mix(ks);last=o;
+ S={pass,sec,at:0,done:false,q:o.map(k=>{const p=mix(IMG[k]).find(x=>x!==lastP[k])||IMG[k][0];lastP[k]=p;const q={k,p,name:'',g:'',a:[]};if(sec)kind(q,sec);return q})};save();draw()};
+const kind=(q,g)=>{q.g=g;q.a=[];q.o=g?F[g].map(f=>mix(f[1].map((_,i)=>i))):[]};
+const full=q=>q.name.trim()&&q.g&&F[q.g].every((_,i)=>q.a[i]!=null&&q.a[i]!=='');
+const list=w=>`<ul>${w.map(([l,a,c])=>`<li>${l}: <b>${c}</b> (${a?'you chose '+a:'no mark'})</li>`).join('')}</ul>`;
+const fields=()=>{const q=S.q[S.at],r=q.c?grade(q):null,off=q.c?' disabled':'',sign=ok=>r?`<span class="${ok?'ok':'bad'}">${ok?'Right':'Wrong'}</span>`:'',cl=ok=>r?` class="r${+ok}"`:'',
+ sel=(id,l,o,v,ok)=>`<label for="${id}"><span>${l} ${sign(ok)}</span><select id="${id}"${off}${cl(ok)}><option value="">Choose</option>${o.map(([x,t])=>`<option value="${x}"${String(v)===String(x)?' selected':''}>${t}</option>`).join('')}</select></label>`;
+ let fb='';if(r){const n=r.h+r.okN,t=r.t+1;fb=`<div class="fb ${r.m>.999?'':r.okN?'part':'wrong'}" id="fb" tabindex="-1" role="status"><h3>${r.m>.999?`Correct! It is ${r.nm}.`:r.okN?`The name is right: ${r.nm}. ${n} of ${t} answers correct.`:`Not correct. This is ${D[q.k][0]}.`}</h3>${r.sp&&r.okN?`<p>Check the spelling: ${r.nm}</p>`:''}${r.two?'<p>This sample is labeled as both conglomerate and breccia, so both are accepted.</p>':''}${r.w.length?'<p style="margin-top:8px">The correct answers are:</p>'+list(r.w):''}</div>`}
+ const D2=r?D[r.key]:null;
+ $('form').innerHTML=fb+`<label for="name"><span>Name of the sample ${sign(r?.okN)}</span><input id="name" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(q.name)}"${off}${cl(r?.okN)}></label>`+(S.sec?'':sel('grp','What is it?',Object.entries(G),q.g,D2&&q.g===D2[1]))+(q.g?F[q.g].map(([l,o],i)=>sel('a'+i,l,(q.o?.[i]||o.map((_,j)=>j)).map(j=>[j,o[j]]),q.a[i]??'',D2&&q.g===D2[1]&&q.a[i]!=null&&q.a[i]!==''&&+q.a[i]===D2[2][i])).join(''):q.c?'':'<p class="soft">Choose the kind of sample to see its property questions.</p>')};
+const draw=()=>{if(S.done)return result();show('test');const q=S.q[S.at],n=S.q.length;$('qn').textContent=`${S.sec?NM[S.sec]+': sample':'Sample'} ${S.at+1} of ${n}`;$('ph').src=pic(q);$('pb').style.width=(S.at+1)/n*100+'%';$('prev').disabled=!S.at;$('next').textContent=!q.c?'Check my answer':S.at===n-1?'See the result':'Next sample';$('ask').hidden=true;fields()};
+$('form').addEventListener('input',e=>{if(e.target.id==='name'){S.q[S.at].name=e.target.value;save()}});
+$('form').addEventListener('change',e=>{const q=S.q[S.at],i=e.target.id;if(i==='grp'){kind(q,e.target.value);fields();$('grp').focus()}else if(i[0]==='a')q.a[+i.slice(1)]=e.target.value;save()});
+const finish=()=>{S.done=true;save();result()};
+$('prev').onclick=()=>{S.at--;save();draw()};
+const check=()=>{S.q[S.at].c=1;save();draw();$('fb').focus({preventScroll:true})};
+$('next').onclick=()=>{const q=S.q[S.at];if(q.c){if(S.at===S.q.length-1)return finish();S.at++;save();return draw()}if(full(q))return check();$('askt').textContent='Some answers are empty. Empty answers get no marks.';$('ask').hidden=false;$('fin').focus()};
+$('form').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='name'){e.preventDefault();($('grp')||$('a0')).focus()}});
+$('back').onclick=()=>{$('ask').hidden=true;$('name').focus()};$('fin').onclick=check;
+const grade=q=>{let k=q.k;const[n,sp]=read(q.name);let two=false;if(k==='breccia'&&n==='conglomerate'){k='conglomerate';two=true}
+ const[nm,g,a]=D[k],okN=n===k,okG=q.g===g;const w=[];let h=okG&&!S.sec?1:0;if(!okG)w.push(['Kind',q.g?G[q.g]:'',G[g]]);
+ a.forEach((x,i)=>{const[l,o]=F[g][i],v=okG?q.a[i]:'';if(v!=null&&v!==''&&+v===x)h++;else w.push([l,v!=null&&v!==''?o[v]:'',o[x]])});
+ return{q,okN,sp,two,nm,g,h,key:k,t:a.length+(S.sec?0:1),w,m:(okN?.5:0)+.5*h/(a.length+(S.sec?0:1)),s:D[q.k][3]}};
+const result=()=>{const R=S.q.map(grade),av=a=>a.length?Math.round(a.reduce((x,y)=>x+y,0)/a.length*100):0,p=av(R.map(r=>r.m)),P=S.pass,named=R.filter(r=>r.okN).length;show('res');
+ $('pct').textContent=p+'%';const v=p>=P+15?['Yes, you would likely pass','']:p>=P?['You would pass, but only just','mid']:p>=P-10?['Not safe yet: just under the pass mark','mid']:['Not ready yet','no'];
+ $('vt').textContent=v[0];$('ver').className='ver '+v[1];$('vp').textContent=`You named ${named} of ${R.length} samples correctly. The pass mark is ${P}%.`+(S.sec?` This covered only ${NM[S.sec].toLowerCase()}.`:'')+(R.length<21?' Take all 21 samples to be sure.':'');
+ const by=g=>R.filter(r=>D[r.q.k][1]===g),B=[['Names',av(R.map(r=>+r.okN))],['Properties',av(R.map(r=>r.h/r.t))]];for(const g in G)if(!S.sec&&by(g).length)B.push([NM[g],av(by(g).map(r=>r.m))]);
+ $('sp').innerHTML=B.map(([l,x])=>`<div>${l}<span><i style="width:${x}%"></i></span><b>${x}%</b></div>`).join('');
+ const W=R.filter(r=>r.m<.999).sort((a,b)=>a.m-b.m);$('rh').textContent=W.length?`Study these ${W.length} again, worst first`:'Every answer was correct';$('again').hidden=!W.length;
+ $('list').innerHTML=[...W,...R.filter(r=>r.m>=.999)].map(r=>`<div class="r"><img src="${pic(r.q)}" alt="${r.nm}"><div><h3>${r.nm}</h3><p>${Math.round(r.m*100)}%</p><p>${r.okN?`<span class="ok">Name correct</span>${r.sp?`, but check the spelling: you wrote “${esc(r.q.name)}”`:''}`:`<span class="bad">Name wrong</span>: ${r.q.name.trim()?`you wrote “${esc(r.q.name)}”`:'left empty'}`}</p>${r.two?'<p class="soft">This sample is labeled as both conglomerate and breccia, so both are accepted. Ask your teacher which one to write.</p>':''}${r.w.length?list(r.w):'<p class="ok">All properties correct</p>'}</div></div>`).join('');
+ $('again').onclick=()=>make(W.map(r=>r.q.k),P,S.sec)};
+$('begin').onclick=()=>{const P=Math.min(100,Math.max(1,+$('pass').value||50)),of=g=>mix(Object.keys(D).filter(k=>D[k][1]===g)),v=document.querySelector('[name=n]:checked').value;v==='10'?make([...of('m').slice(0,4),...of('i').slice(0,3),...of('s').slice(0,3)],P):v==='all'?make(Object.keys(D),P):make(of(v),P,v)};
+$('new').onclick=()=>{S=null;show('start')};
+$('mos').innerHTML=['043','046','023','066','036','010'].map(p=>`<img src="img/s${p}.jpg" alt="">`).join('');
+}
+</script></body></html>
